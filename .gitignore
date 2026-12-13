@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Experiment outputs
+results/
+tb_logs/
+logs/
+*.log
+*.ckpt
+*.pt
+*.pth
+*.th
+
+# StarCraft II / SMAC
+3rdparty/
+StarCraftII/
+*.SC2Map
+*.SC2Replay
