@@ -4,7 +4,8 @@
 |---|---|---|
 | Run 9：3m 100k 训练 | [run09_3m_100k_seed1.md](run09_3m_100k_seed1.md) | COMPLETED |
 | Run 10：3m checkpoint 评估 | [run10_3m_100k_checkpoint_seed1.md](run10_3m_100k_checkpoint_seed1.md) | COMPLETED |
-| Run 11：3m 最终 checkpoint 多种子评估 | [run11_3m_100k_checkpoint_seed_sweep.md](run11_3m_100k_checkpoint_seed_sweep.md) | PLANNED |
+| Run 11：3m 最终 checkpoint 多种子评估 | [run11_3m_100k_checkpoint_seed_sweep.md](run11_3m_100k_checkpoint_seed_sweep.md) | COMPLETED |
+| Run 12：3m checkpoint 扩展种子评估 | [run12_3m_100k_checkpoint_seed_111_150.md](run12_3m_100k_checkpoint_seed_111_150.md) | PLANNED |
 | 新实验模板 | [TEMPLATE.md](TEMPLATE.md) | 模板 |
 
 ## 命名规则
