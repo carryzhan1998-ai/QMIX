@@ -61,8 +61,8 @@ def run(_run, _config, _log):
 
     print("Exiting script")
 
-    # Making sure framework really exits
-    os._exit(os.EX_OK)
+    # Let Sacred finalize stdout capture, run.json and metrics.json.
+    return
 
 # 评估函数(在训练间隙或者训练结束后用来测试智能体性能的)
 def evaluate_sequential(args, runner):
@@ -243,6 +243,15 @@ def run_sequential(args, logger):
             logger.log_stat("episode", episode, runner.t_env)
             logger.print_recent_stats()
             last_log_T = runner.t_env
+
+    # The periodic save interval can fall between the last in-loop checkpoint
+    # and t_max. Always keep the final online model when saving is enabled.
+    if args.save_model and model_save_time != runner.t_env:
+        model_save_time = runner.t_env
+        save_path = os.path.join(args.local_results_path, "models", args.unique_token, str(runner.t_env))
+        os.makedirs(save_path, exist_ok=True)
+        logger.console_logger.info("Saving final models to {}".format(save_path))
+        learner.save_models(save_path)
 
     runner.close_env()
     logger.console_logger.info("Finished Training")

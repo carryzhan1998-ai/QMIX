@@ -1,0 +1,25 @@
+# 实验笔记索引
+
+| 实验 | 文件 | 状态 |
+|---|---|---|
+| Run 9：3m 100k 训练 | [run09_3m_100k_seed1.md](run09_3m_100k_seed1.md) | COMPLETED |
+| Run 10：3m checkpoint 评估 | [run10_3m_100k_checkpoint_seed1.md](run10_3m_100k_checkpoint_seed1.md) | COMPLETED |
+| 新实验模板 | [TEMPLATE.md](TEMPLATE.md) | 模板 |
+
+## 命名规则
+
+```text
+run<编号>_<地图>_<主要变量>_seed<种子>.md
+exp<编号>_<消融变量>_<地图>_seed<种子>.md
+```
+
+## 新实验检查清单
+
+- [ ] 实验者在开跑前亲自填写预测、依据和反例条件
+- [ ] Codex 记录完整启动命令
+- [ ] Codex 记录代码改动文件和行号
+- [ ] Codex 记录 Sacred、TensorBoard 和 checkpoint 路径
+- [ ] Codex 记录胜率、奖励、损失、TD 误差等关键数据
+- [ ] 实验者在跑完后亲自填写差异归因
+
+“启动前（预测）”和“跑完后（归因）”不得由 Codex 代写。

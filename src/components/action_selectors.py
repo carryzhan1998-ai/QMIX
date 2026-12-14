@@ -8,11 +8,20 @@ REGISTRY = {}
 class MultinomialActionSelector():
 
     def __init__(self, args):
+        # 把全局配置对象挂在实例上,后续self.args.gamma / lr/ batch_size 都从这里取
         self.args = args
 
-        self.schedule = DecayThenFlatSchedule(args.epsilon_start, args.epsilon_finish, args.epsilon_anneal_time,
-                                              decay="linear")
+        self.schedule = DecayThenFlatSchedule(
+            args.epsilon_start,     # 起点 ε, 通常1.0(100%随机)
+            args.epsilon_finish,    # 终点 ε, 通常0.05(保留5%随机)
+            args.epsilon_anneal_time, # 衰减总步数, 通常50000
+            decay="linear" # 线性衰减(另一选项是"exp"指数衰减)
+                                            )
+        # 它的作用是eval(t)返回当前步t的ε值, 线性衰减公式: ε = ε_start - (ε_start - ε_finish) * t / ε_anneal_time
+
         self.epsilon = self.schedule.eval(0)
+
+        # 兼容旧配置文件
         self.test_greedy = getattr(args, "test_greedy", True)
 
     def select_action(self, agent_inputs, avail_actions, t_env, test_mode=False):

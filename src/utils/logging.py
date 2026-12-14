@@ -2,6 +2,18 @@ from collections import defaultdict
 import logging
 import numpy as np
 
+
+def _as_python_scalar(value):
+    """Convert tensors and NumPy scalars to values loggers can serialize."""
+    if hasattr(value, "detach"):
+        value = value.detach().cpu()
+        if value.numel() == 1:
+            return value.item()
+    if isinstance(value, np.generic):
+        return value.item()
+    return value
+
+
 class Logger:
     def __init__(self, console_logger):
         self.console_logger = console_logger
@@ -24,6 +36,7 @@ class Logger:
         self.use_sacred = True
 
     def log_stat(self, key, value, t, to_sacred=True):
+        value = _as_python_scalar(value)
         self.stats[key].append((t, value))
 
         if self.use_tb:
