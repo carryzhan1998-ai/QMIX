@@ -7,7 +7,8 @@
 | Run 11：3m 最终 checkpoint 多种子评估 | [run11_3m_100k_checkpoint_seed_sweep.md](run11_3m_100k_checkpoint_seed_sweep.md) | COMPLETED |
 | Run 13：3m 2M 标准 QMIX 基线 | [run13_3m_2m_baseline_seed1.md](run13_3m_2m_baseline_seed1.md) | COMPLETED |
 | Run 15：8m 2M 标准 QMIX 基线 | [run15_8m_2m_baseline_seed1.md](run15_8m_2m_baseline_seed1.md) | COMPLETED |
-| Run 16：2s3z 2M 标准 QMIX 基线 | [run16_2s3z_2m_baseline_seed1.md](run16_2s3z_2m_baseline_seed1.md) | PLANNED |
+| Run 16：2s3z 2M 标准 QMIX 基线 | [run16_2s3z_2m_baseline_seed1.md](run16_2s3z_2m_baseline_seed1.md) | COMPLETED |
+| Run 17：3s5z 2M 标准 QMIX 基线 | [run17_3s5z_2m_baseline_seed1.md](run17_3s5z_2m_baseline_seed1.md) | PLANNED |
 | 新实验模板 | [TEMPLATE.md](TEMPLATE.md) | 模板 |
 
 ## 命名规则
