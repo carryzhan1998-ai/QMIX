@@ -2,6 +2,7 @@
 
 | 实验 | 文件 | 状态 |
 |---|---|---|
+| 基础地图计划 | [BASELINE_PLAN.md](BASELINE_PLAN.md) | 进行中 |
 | Run 9：3m 100k 训练 | [run09_3m_100k_seed1.md](run09_3m_100k_seed1.md) | COMPLETED |
 | Run 10：3m checkpoint 评估 | [run10_3m_100k_checkpoint_seed1.md](run10_3m_100k_checkpoint_seed1.md) | COMPLETED |
 | Run 11：3m 最终 checkpoint 多种子评估 | [run11_3m_100k_checkpoint_seed_sweep.md](run11_3m_100k_checkpoint_seed_sweep.md) | COMPLETED |
@@ -10,6 +11,8 @@
 | Run 16：2s3z 2M 标准 QMIX 基线 | [run16_2s3z_2m_baseline_seed1.md](run16_2s3z_2m_baseline_seed1.md) | COMPLETED |
 | Run 17：3s5z 2M 标准 QMIX 基线 | [run17_3s5z_2m_baseline_seed1.md](run17_3s5z_2m_baseline_seed1.md) | COMPLETED |
 | Run 18：1c3s5z 2M 标准 QMIX 基线 | [run18_1c3s5z_2m_baseline_seed1.md](run18_1c3s5z_2m_baseline_seed1.md) | PLANNED |
+| Run 20：5m_vs_6m 2M 标准 QMIX 基线 | [run20_5m_vs_6m_2m_baseline_seed1.md](run20_5m_vs_6m_2m_baseline_seed1.md) | PLANNED |
+| Run 21：3s_vs_5z 2M 标准 QMIX 基线 | [run21_3s_vs_5z_2m_baseline_seed1.md](run21_3s_vs_5z_2m_baseline_seed1.md) | PLANNED |
 | 新实验模板 | [TEMPLATE.md](TEMPLATE.md) | 模板 |
 
 ## 命名规则
