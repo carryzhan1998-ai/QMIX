@@ -24,9 +24,9 @@
 
 | 难度 | 地图 | 状态 |
 |---|---|---|
-| Medium | 5m_vs_6m | READY TO RUN |
-| Medium | 3s_vs_5z | READY TO RUN |
-| Medium | 8m_vs_9m | PLANNED |
+| Medium | 5m_vs_6m | RUNNING |
+| Medium | 3s_vs_5z | RUNNING |
+| Medium | 8m_vs_9m | READY TO RUN |
 | Hard/Super Hard | 3s5z_vs_3s6z | PLANNED |
 | Hard/Super Hard | MMM2 | PLANNED |
 | Hard/Super Hard | 2c_vs_64zg | PLANNED |
