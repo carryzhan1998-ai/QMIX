@@ -29,10 +29,10 @@
 | Medium | 8m_vs_9m | COMPLETED |
 | Hard/Super Hard | 3s5z_vs_3s6z | RUNNING |
 | Hard/Super Hard | MMM2 | RUNNING |
-| Hard/Super Hard | 2c_vs_64zg | READY TO RUN |
-| Hard/Super Hard | 10m_vs_11m | READY TO RUN |
+| Hard/Super Hard | 2c_vs_64zg | RUNNING |
+| Hard/Super Hard | 10m_vs_11m | RUNNING |
+| Hard/Super Hard | 6h_vs_8z | READY TO RUN |
 | Hard/Super Hard | 27m_vs_30m | PLANNED |
-| Hard/Super Hard | 6h_vs_8z | PLANNED |
 
 ## 执行顺序
 
