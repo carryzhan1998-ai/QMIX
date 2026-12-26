@@ -18,16 +18,16 @@
 | Easy | 8m | COMPLETED |
 | Easy | 2s3z | COMPLETED |
 | Easy | 3s5z | COMPLETED |
-| Easy | 1c3s5z | 云端已完成，待同步归档 |
+| Easy | 1c3s5z | COMPLETED |
 
 ## 待完成
 
 | 难度 | 地图 | 状态 |
 |---|---|---|
-| Medium | 5m_vs_6m | RUNNING |
-| Medium | 3s_vs_5z | RUNNING |
-| Medium | 8m_vs_9m | READY TO RUN |
-| Hard/Super Hard | 3s5z_vs_3s6z | PLANNED |
+| Medium | 5m_vs_6m | COMPLETED |
+| Medium | 3s_vs_5z | COMPLETED |
+| Medium | 8m_vs_9m | COMPLETED |
+| Hard/Super Hard | 3s5z_vs_3s6z | READY TO RUN |
 | Hard/Super Hard | MMM2 | PLANNED |
 | Hard/Super Hard | 2c_vs_64zg | PLANNED |
 | Hard/Super Hard | 10m_vs_11m | PLANNED |
@@ -36,7 +36,7 @@
 
 ## 执行顺序
 
-1. 先完成三张 Medium 地图。
-2. 再完成六张 Hard/Super Hard 地图。
+1. 三张 Medium 地图已完成。
+2. 按顺序完成六张 Hard/Super Hard 地图。
 3. 所有地图使用相同预算、评测协议和 seed。
 4. 基础地图完成后，从 1c3s5z 的 no-abs 消融开始模块实验。

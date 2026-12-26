@@ -27,3 +27,6 @@ logs/
 StarCraftII/
 *.SC2Map
 *.SC2Replay
+
+# Local experiment archives
+artifacts/
