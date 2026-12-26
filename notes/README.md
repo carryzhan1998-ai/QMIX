@@ -15,6 +15,9 @@
 | Run 21：3s_vs_5z 2M 标准 QMIX 基线 | [run21_3s_vs_5z_2m_baseline_seed1.md](run21_3s_vs_5z_2m_baseline_seed1.md) | COMPLETED |
 | Run 22：8m_vs_9m 2M 标准 QMIX 基线 | [run22_8m_vs_9m_2m_baseline_seed1.md](run22_8m_vs_9m_2m_baseline_seed1.md) | COMPLETED |
 | Run 23：3s5z_vs_3s6z 2M 标准 QMIX 基线 | [run23_3s5z_vs_3s6z_2m_baseline_seed1.md](run23_3s5z_vs_3s6z_2m_baseline_seed1.md) | PLANNED |
+| Run 24：MMM2 2M 标准 QMIX 基线 | [run24_MMM2_2m_baseline_seed1.md](run24_MMM2_2m_baseline_seed1.md) | PLANNED |
+| Run 25：2c_vs_64zg 2M 标准 QMIX 基线 | [run25_2c_vs_64zg_2m_baseline_seed1.md](run25_2c_vs_64zg_2m_baseline_seed1.md) | PLANNED |
+| Run 26：10m_vs_11m 2M 标准 QMIX 基线 | [run26_10m_vs_11m_2m_baseline_seed1.md](run26_10m_vs_11m_2m_baseline_seed1.md) | PLANNED |
 | 新实验模板 | [TEMPLATE.md](TEMPLATE.md) | 模板 |
 
 ## 命名规则
