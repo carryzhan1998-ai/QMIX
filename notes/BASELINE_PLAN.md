@@ -32,7 +32,7 @@
 | Hard/Super Hard | 2c_vs_64zg | COMPLETED |
 | Hard/Super Hard | 10m_vs_11m | COMPLETED |
 | Hard/Super Hard | 6h_vs_8z | COMPLETED |
-| Hard/Super Hard | 27m_vs_30m | READY TO RUN（单独运行） |
+| Hard/Super Hard | 27m_vs_30m | COMPLETED |
 
 ## 执行顺序
 
